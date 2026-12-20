@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - index.qmd
+    - posts/
+    - books/books.qmd
+    - Apps/
 
 website:
   title: "curiosity-notes"
@@ -13,18 +18,8 @@ website:
     left:
       - text: Posts
         href: index.qmd
-      - text: TIL
-        href: TIL.qmd
       - text: Books
         href: books/books.qmd
-      - text: AI Art
-        menu:
-          - text: Stable Diffusion
-            href: ai_art-sd.ipynb
-          - text: Disco Diffusion
-            href: ai_art-dd.ipynb
-      - text: Projects
-        href: projects.qmd
       - text: Apps
         menu:
           - text: Long Text Pic
@@ -36,7 +31,6 @@ website:
           - text: Lexigen
             href: Apps/Lexigen.qmd
     right:
-      - about.qmd
       - icon: github
         href: https://github.com/feynlee
         aria-label: GitHub
@@ -49,100 +43,6 @@ website:
             icon: rss
             href: https://feynlee.github.io/curiosity-notes/index.xml
             aria-label: Posts RSS
-          - text: Subscribe to TIL
-            icon: rss
-            href: https://feynlee.github.io/curiosity-notes/TIL.xml
-            aria-label: TIL RSS
-          - text: Subscribe to Projects
-            icon: rss
-            href: https://feynlee.github.io/curiosity-notes/projects.xml
-            aria-label: Projects RSS
-  sidebar:
-    - id: til
-      title: TIL
-      contents:
-        - section: '2022'
-          contents:
-          - text: Nbdev_ignore
-            href: TIL/2022/2022-11-23-aws-private_subnet_setup.ipynb
-          - text: Whisper2Subtitles
-            href: TIL/2022/2022-11-16-fastai-store_attr_infinite_recursion.ipynb
-          - text: DreamBooth
-            href: TIL/2022/2022-11-15-fastai-show_training_loop.ipynb
-        - section: '2023'
-          contents:
-          - text: $() in Bash vs in Zsh
-            href: TIL/2023/2023-01-03-()_in_bash_vs_in_zsh.ipynb
-          - text: Get Function from Modules Using its Name
-            href: TIL/2023/2023-01-13-get_function_with_its_name.ipynb
-          - text: "Subtle Bug: Variable Shadows Function"
-            href: TIL/2023/2023-04-02-variable_shadows_function.ipynb
-          - text: Incorporating Google Admob in SwiftUI
-            href: TIL/2023/2023-10-30-Incorporating_Google_Admob_in_SwiftUI.ipynb
-    - id: projects
-      title: Projects
-      contents:
-        - text: pikaQ
-          href: Projects/2023-09-04-PikaQ.ipynb
-        - text: Latent Upscale
-          href: Projects/2023-07-16-Latent_Upscale.md
-        - text: Long Text Pic
-          href: Projects/2023-06-20-Long_Text_Pic.md
-        - text: Code-Insertion
-          href: Projects/2022-11-25-Code_Insertion.md
-        - text: Nbdev_ignore
-          href: Projects/2022-11-21-Nbdev_ignore.md
-        - text: Whisper2Subtitles
-          href: Projects/2022-11-09-Whisper2Subtitles.md
-        - text: DreamBooth
-          href: Projects/2022-10-01-DreamBooth.md
-        - text: Learning Blender
-          href: Projects/2021-12-15-Learning_Blender.md
-    - id: ai_art
-      title: AI Art
-      contents:
-        - section: Stable Diffusion
-          href: ai_art-sd.ipynb
-          contents:
-            - text: Cyberpunk Knight
-              href: AI_art/stable_diffusion/Cyberpunk_Knight.md
-            - text: Practice
-              href: AI_art/stable_diffusion/Practice.md
-            - text: Year of the Rabbit
-              href: AI_art/stable_diffusion/happy_the_year_of_the_rabbit.md
-            - text: This Fleeting Life
-              href: AI_art/stable_diffusion/this_fleeting_life.md
-            - text: Christmas Gift
-              href: AI_art/stable_diffusion/Christmas_gift.md
-            - text: Horse
-              href: AI_art/stable_diffusion/horse.md
-        - section: Disco Diffusion
-          href: ai_art-dd.ipynb
-          contents:
-            - text: Temple
-              href: AI_art/disco_diffusion/01-temple.md
-            - text: Cherry Blossom
-              href: AI_art/disco_diffusion/02-cherry_blossom.md
-            - text: Forest
-              href: AI_art/disco_diffusion/03-forest.md
-            - text: Dusk
-              href: AI_art/disco_diffusion/04-dusk.md
-            - text: Islands
-              href: AI_art/disco_diffusion/05-islands.md
-            - text: Peter Pan
-              href: AI_art/disco_diffusion/06-peter_pan.md
-            - text: Lagoon
-              href: AI_art/disco_diffusion/07-lagoon.md
-            - text: Roses
-              href: AI_art/disco_diffusion/08-roses.md
-            - text: Space Station
-              href: AI_art/disco_diffusion/09-space_station.md
-            - text: Night Fortress
-              href: AI_art/disco_diffusion/10-night_fortress.md
-            - text: Jellyfish
-              href: AI_art/disco_diffusion/11-jellyfish.md
-            - text: Single
-              href: AI_art/disco_diffusion/12-singles.md
 
 
 # so that R, Python, and Julia code is only executed locally
