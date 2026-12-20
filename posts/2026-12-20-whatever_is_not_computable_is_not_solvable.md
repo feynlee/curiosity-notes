@@ -11,8 +11,6 @@ categories:
 toc: true
 ---
 
-*[中文版](2026-12-20-whatever_is_not_computable_is_not_solvable-zh.md)*
-
 ![](images/2026/computability-banner.jpg)
 
 Said the other way around: **whatever can be solved, can be computed.**
