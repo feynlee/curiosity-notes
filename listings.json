@@ -2,7 +2,6 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/2026-12-20-whatever_is_not_computable_is_not_solvable-zh.html",
       "/posts/2026-12-20-whatever_is_not_computable_is_not_solvable.html",
       "/posts/2023-11-27-How_to_use_TextKit2.html",
       "/posts/2023-06-20-How_to_Release_Your_First_iOS_App.html",
@@ -19,6 +18,38 @@
       "/posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html",
       "/posts/2016-05-02-notes-for-learning-d3-js.html",
       "/posts/2014-11-22-black-hole-physics-in-interstellar.html"
+    ]
+  },
+  {
+    "listing": "/books/books.html",
+    "items": []
+  },
+  {
+    "listing": "/ai_art-dd.html",
+    "items": [
+      "/AI_art/disco_diffusion/01-temple.html",
+      "/AI_art/disco_diffusion/02-cherry_blossom.html",
+      "/AI_art/disco_diffusion/03-forest.html",
+      "/AI_art/disco_diffusion/04-dusk.html",
+      "/AI_art/disco_diffusion/05-islands.html",
+      "/AI_art/disco_diffusion/06-peter_pan.html",
+      "/AI_art/disco_diffusion/07-lagoon.html",
+      "/AI_art/disco_diffusion/08-roses.html",
+      "/AI_art/disco_diffusion/09-space_station.html",
+      "/AI_art/disco_diffusion/10-night_fortress.html",
+      "/AI_art/disco_diffusion/11-jellyfish.html",
+      "/AI_art/disco_diffusion/12-singles.html"
+    ]
+  },
+  {
+    "listing": "/ai_art-sd.html",
+    "items": [
+      "/AI_art/stable_diffusion/Cyberpunk_Knight.html",
+      "/AI_art/stable_diffusion/Practice.html",
+      "/AI_art/stable_diffusion/happy_the_year_of_the_rabbit.html",
+      "/AI_art/stable_diffusion/this_fleeting_life.html",
+      "/AI_art/stable_diffusion/Christmas_gift.html",
+      "/AI_art/stable_diffusion/horse.html"
     ]
   },
   {
@@ -39,38 +70,6 @@
       "/TIL/2022/2022-11-15-fastai-show_training_loop.html",
       "/TIL/2022/2022-11-06-pip_install_from_private_repo.html"
     ]
-  },
-  {
-    "listing": "/ai_art-sd.html",
-    "items": [
-      "/AI_art/stable_diffusion/Cyberpunk_Knight.html",
-      "/AI_art/stable_diffusion/Practice.html",
-      "/AI_art/stable_diffusion/happy_the_year_of_the_rabbit.html",
-      "/AI_art/stable_diffusion/this_fleeting_life.html",
-      "/AI_art/stable_diffusion/Christmas_gift.html",
-      "/AI_art/stable_diffusion/horse.html"
-    ]
-  },
-  {
-    "listing": "/ai_art-dd.html",
-    "items": [
-      "/AI_art/disco_diffusion/01-temple.html",
-      "/AI_art/disco_diffusion/02-cherry_blossom.html",
-      "/AI_art/disco_diffusion/03-forest.html",
-      "/AI_art/disco_diffusion/04-dusk.html",
-      "/AI_art/disco_diffusion/05-islands.html",
-      "/AI_art/disco_diffusion/06-peter_pan.html",
-      "/AI_art/disco_diffusion/07-lagoon.html",
-      "/AI_art/disco_diffusion/08-roses.html",
-      "/AI_art/disco_diffusion/09-space_station.html",
-      "/AI_art/disco_diffusion/10-night_fortress.html",
-      "/AI_art/disco_diffusion/11-jellyfish.html",
-      "/AI_art/disco_diffusion/12-singles.html"
-    ]
-  },
-  {
-    "listing": "/books/books.html",
-    "items": []
   },
   {
     "listing": "/projects.html",
