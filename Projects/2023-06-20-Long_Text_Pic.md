@@ -1,5 +1,5 @@
 ---
-title: Lon Text Pic
+title: Long Text Pic
 date: '2023-06-20'
 description: An iOS app that generates a long picture from a long text, written in Swift.
 draft: false

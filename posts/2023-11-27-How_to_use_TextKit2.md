@@ -6,6 +6,7 @@ layout: post
 title: How to use TextKit2
 image: images/2023/Long-Text-Pic-banner.png
 featured_img_background: white
+description: Notes on using TextKit 2 with a SwiftUI UIViewRepresentable.
 tag_line: Some learning notes on TextKit2
 excerpt:
 categories:
