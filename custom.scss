@@ -19,8 +19,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* navbar: light, thin border, blur */
 .navbar {
-  background: rgba(255,255,255,.85) !important;
-  backdrop-filter: saturate(180%) blur(12px);
+  background: #ffffff !important;
   border-bottom: 1px solid rgba(0,0,0,.07);
   position: sticky; top: 0; z-index: 1030;
 }
@@ -28,22 +27,18 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .navbar .nav-link { font-weight: 500; border-radius: .5rem; }
 .navbar .nav-link:hover, .navbar .nav-link.active { color: #4f46e5 !important; background: rgba(79,70,229,.08); }
 
-/* banner header */
-.quarto-title-banner { color: #fff !important; position: relative; }
-.quarto-title-banner:not([style*="background-image"]) {
-  background: linear-gradient(135deg, #1e1b4b 0%, #4f46e5 100%) !important;
+/* banner header: soft tint, dark text, matches the white navbar */
+.quarto-title-banner {
+  background: #f5f6ff !important;
+  color: #1f2430 !important;
+  border-bottom: 1px solid rgba(79,70,229,.12);
 }
-.quarto-title-banner[style*="background-image"] { background-size: cover; background-position: center; }
-.quarto-title-banner[style*="background-image"]::before {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(15,15,45,.55), rgba(15,15,45,.75));
-}
-.quarto-title-banner > * { position: relative; }
-.quarto-title-banner h1, .quarto-title-banner .title, .quarto-title-banner .subtitle { color: #fff !important; }
+.quarto-title-banner h1, .quarto-title-banner .title, .quarto-title-banner .subtitle,
+.quarto-title-banner .description { color: #1f2430 !important; }
 .quarto-title-banner .quarto-title .title { font-weight: 800; letter-spacing: -.02em; }
-.quarto-title-banner .description { opacity: .9; }
+.quarto-title-banner .description { opacity: .75; }
 .quarto-title-banner .quarto-categories .quarto-category {
-  background: rgba(255,255,255,.14); border: 0; color: #fff; border-radius: 999px;
+  background: rgba(79,70,229,.1); border: 0; color: #4f46e5; border-radius: 999px;
 }
 
 /* reading column */
