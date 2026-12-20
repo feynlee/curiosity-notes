@@ -386,7 +386,7 @@ join m on v.col1 = m.col1 and v.col2 = m.col2</code></pre>
   <category>Tools</category>
   <guid>https://feynlee.github.io/curiosity-notes/Projects/2023-09-04-PikaQ.html</guid>
   <pubDate>Mon, 04 Sep 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://feynlee.github.io/curiosity-notes/Projects/images/pikaq-banner.png" medium="image" type="image/png" height="76" width="144"/>
+  <media:content url="https://pbs.twimg.com/media/F5MYuEQXwAAXx04?format=jpg&amp;name=large" medium="image"/>
 </item>
 <item>
   <title>Latent Upscale Plugin for Automatic1111 (Stable Diffusion)</title>
