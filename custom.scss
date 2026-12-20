@@ -5,7 +5,7 @@ $primary: #4f46e5;
 $link-color: #4f46e5;
 $link-decoration: none;
 $body-color: #1f2430;
-$body-bg: #ffffff;
+$body-bg: #f7f7fd;
 $border-radius: 0.6rem;
 $navbar-bg: #ffffff;
 $navbar-fg: #1f2430;
@@ -17,28 +17,32 @@ $line-height-base: 1.7;
 body { -webkit-font-smoothing: antialiased; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-/* navbar: light, thin border, blur */
+/* navbar: deep navy with amber accent, same on every page */
 .navbar {
-  background: #ffffff !important;
-  border-bottom: 1px solid rgba(0,0,0,.07);
+  background: linear-gradient(90deg, #14123a 0%, #26226b 100%) !important;
+  border-bottom: 2px solid #f5b942;
   position: sticky; top: 0; z-index: 1030;
 }
+.navbar, .navbar .nav-link, .navbar .navbar-brand, .navbar .navbar-title,
+.navbar .navbar-nav .nav-link, .navbar .bi, .navbar .aa-SearchButton, .navbar-toggler { color: #eef0ff !important; }
 .navbar .navbar-brand .navbar-title { font-weight: 800; letter-spacing: -.02em; }
 .navbar .nav-link { font-weight: 500; border-radius: .5rem; }
-.navbar .nav-link:hover, .navbar .nav-link.active { color: #4f46e5 !important; background: rgba(79,70,229,.08); }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #f5b942 !important; background: rgba(255,255,255,.08); }
+.navbar .navbar-toggler-icon { filter: invert(1); }
+.dropdown-menu { border-radius: .7rem; border: 1px solid rgba(0,0,0,.08); box-shadow: 0 10px 30px rgba(20,20,60,.18); }
 
-/* banner header: soft tint, dark text, matches the white navbar */
+/* banner header: navy to indigo, amber tags */
 .quarto-title-banner {
-  background: #f5f6ff !important;
-  color: #1f2430 !important;
-  border-bottom: 1px solid rgba(79,70,229,.12);
+  background: linear-gradient(135deg, #14123a 0%, #3730a3 100%) !important;
+  color: #fff !important;
+  border-bottom: 0;
 }
 .quarto-title-banner h1, .quarto-title-banner .title, .quarto-title-banner .subtitle,
-.quarto-title-banner .description { color: #1f2430 !important; }
+.quarto-title-banner .description { color: #fff !important; }
 .quarto-title-banner .quarto-title .title { font-weight: 800; letter-spacing: -.02em; }
-.quarto-title-banner .description { opacity: .75; }
+.quarto-title-banner .description { opacity: .85; }
 .quarto-title-banner .quarto-categories .quarto-category {
-  background: rgba(79,70,229,.1); border: 0; color: #4f46e5; border-radius: 999px;
+  background: #f5b942; border: 0; color: #14123a; font-weight: 600; border-radius: 999px;
 }
 
 /* reading column */
@@ -70,7 +74,7 @@ pre.sourceCode, div.sourceCode { border-radius: .6rem; }
 
 /* listings: grid cards (projects, TIL) */
 .quarto-grid-item.card {
-  border: 1px solid rgba(0,0,0,.08); border-radius: .9rem; overflow: hidden;
+  border: 1px solid rgba(79,70,229,.12); border-radius: .9rem; overflow: hidden; background: #fff;
   transition: transform .18s ease, box-shadow .18s ease;
 }
 .quarto-grid-item.card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(20,20,60,.14); }
@@ -93,3 +97,8 @@ pre.sourceCode, div.sourceCode { border-radius: .6rem; }
   main.content { font-size: 1rem; }
 }
 
+
+/* navbar search icon on the dark bar */
+.navbar #quarto-search .aa-DetachedSearchButtonIcon,
+.navbar #quarto-search .aa-DetachedSearchButtonIcon *,
+.navbar #quarto-search .aa-SearchIcon { color: #eef0ff !important; fill: #eef0ff !important; }
