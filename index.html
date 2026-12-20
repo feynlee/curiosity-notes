@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-3f418c0a1af92b3d03a8c930c3125fbd.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-9c3a1e1c6575ec7941e65798f543bd82.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e1ea66dab1bf973bb60fd0616ff3fc2f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-75275a91616a9bd4c6fe6e1a04288a98.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -98,12 +99,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-343667243"></script>
 
@@ -150,30 +145,27 @@ window.Quarto = {
 
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="curiosity-notes" href="index.xml" data-external="1"><meta property="og:title" content="Posts – curiosity-notes">
-<meta property="og:image" content="https://feynlee.github.io/curiosity-notes/posts/images/2023/Long-Text-Pic-banner.png">
+<meta property="og:image" content="https://feynlee.github.io/curiosity-notes/posts/images/2026/computability-banner.jpg">
 <meta property="og:site_name" content="curiosity-notes">
-<meta property="og:image:height" content="1000">
-<meta property="og:image:width" content="1255">
+<meta property="og:image:height" content="887">
+<meta property="og:image:width" content="1774">
 <meta name="twitter:title" content="Posts – curiosity-notes">
-<meta name="twitter:image" content="https://feynlee.github.io/curiosity-notes/posts/images/2023/Long-Text-Pic-banner.png">
-<meta name="twitter:image-height" content="1000">
-<meta name="twitter:image-width" content="1255">
+<meta name="twitter:image" content="https://feynlee.github.io/curiosity-notes/posts/images/2026/computability-banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">curiosity-notes</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -276,6 +268,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -301,9 +294,9 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(15)</span></div><div class="category" data-category="RGF0YSUyMFNjaWVuY2U=">Data Science <span class="quarto-category-count">(3)</span></div><div class="category" data-category="SW5mb3JtYXRpb24lMjBTY2llbmNl">Information Science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UGh5c2ljcw==">Physics <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UHJvZ3JhbW1pbmc=">Programming <span class="quarto-category-count">(4)</span></div><div class="category" data-category="VHJhdmVs">Travel <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V2Vi">Web <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(17)</span></div><div class="category" data-category="QUk=">AI <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RGF0YSUyMFNjaWVuY2U=">Data Science <span class="quarto-category-count">(3)</span></div><div class="category" data-category="SW5mb3JtYXRpb24lMjBTY2llbmNl">Information Science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWF0aA==">Math <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UGhpbG9zb3BoeQ==">Philosophy <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UGh5c2ljcw==">Physics <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UHJvZ3JhbW1pbmc=">Programming <span class="quarto-category-count">(4)</span></div><div class="category" data-category="VHJhdmVs">Travel <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V2Vi">Web <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -315,30 +308,104 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1701043200000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="749">
-<div class="thumbnail"><a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="QUklMkNNYXRoJTJDUGhpbG9zb3BoeQ==" data-listing-date-sort="1797724800000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="236">
+<div class="thumbnail"><a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable-zh.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/images/2026/computability-banner.jpg" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable-zh.html" class="no-external-icon">一切不可计算的，都无解</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QUk='); return false;">AI</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWF0aA=='); return false;">Math</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UGhpbG9zb3BoeQ=='); return false;">Philosophy</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable-zh.html" class="no-external-icon">
+<p>彭罗斯错在哪里，为什么直觉也是计算，以及这对世界意味着什么。</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable-zh.html" class="no-external-icon">
+<div class="listing-date">
+Dec 20, 2026
+</div>
+<div class="listing-author">
+Ziyue Li
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="QUklMkNNYXRoJTJDUGhpbG9zb3BoeQ==" data-listing-date-sort="1797724800000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="23" data-listing-word-count-sort="4436">
+<div class="thumbnail"><a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/images/2026/computability-banner.jpg" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable.html" class="no-external-icon">Whatever Is Not Computable Is Not Solvable</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QUk='); return false;">AI</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWF0aA=='); return false;">Math</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UGhpbG9zb3BoeQ=='); return false;">Philosophy</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable.html" class="no-external-icon">
+<p>Why Penrose is wrong, why intuition is computation too, and what that says about the world.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-12-20-whatever_is_not_computable_is_not_solvable.html" class="no-external-icon">
+<div class="listing-date">
+Dec 20, 2026
+</div>
+<div class="listing-author">
+Ziyue Li
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1701043200000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="749">
+<div class="thumbnail"><a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2023/Long-Text-Pic-banner.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external">How to use TextKit2</a>
+<a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external-icon">How to use TextKit2</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvZ3JhbW1pbmc='); return false;">Programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external-icon">
 <div class="sourceCode" id="cb1"><pre class="sourceCode numberSource swift number-lines code-with-copy"><code class="sourceCode swift"><span id="cb1-1"><span class="kw">struct</span> TextEditorView<span class="op">:</span> <span class="dt">UIViewRepresentable</span> <span class="op">{</span></span>
 <span id="cb1-2">    <span class="kw">func</span> <span class="fu">makeUIView</span><span class="op">(</span><span class="va">context</span><span class="op">:</span> <span class="dt">Context</span><span class="op">)</span> -&gt; <span class="fu">CustomTextView</span> <span class="op">{</span></span>
 <span id="cb1-3">        <span class="co">// Use TextKit2</span></span>
 <span id="cb1-4">        <span class="kw">let</span> <span class="va">textContentStorage</span> <span class="op">=</span> NSTextContentS…<span class="op"></span></span><span id="cb1-5"><span class="kw"></span><span class="va"></span><span class="op"></span><span class="op"></span></span><span id="cb1-6"><span class="kw"></span><span class="va"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span></span><span id="cb1-7"></span><span id="cb1-8"><span class="op"></span><span class="op"></span></span><span id="cb1-9"><span class="op"></span><span class="op"></span><span class="op"></span></span><span id="cb1-10"></span><span id="cb1-11"><span class="kw"></span><span class="va"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="dv"></span><span class="op"></span></span><span id="cb1-12"><span class="op"></span><span class="op"></span></span><span id="cb1-13"></span><span id="cb1-14"><span class="co"></span></span><span id="cb1-15"><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="dv"></span><span class="op"></span><span class="op"></span><span class="dv"></span><span class="op"></span><span class="op"></span><span class="dv"></span><span class="op"></span><span class="op"></span><span class="dv"></span><span class="op"></span></span><span id="cb1-16"><span class="co"></span></span><span id="cb1-17"><span class="op"></span><span class="op"></span><span class="op"></span><span class="dv"></span></span><span id="cb1-18"></span><span id="cb1-19"><span class="co"></span></span><span id="cb1-20"><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span></span><span id="cb1-21"><span class="op"></span><span class="op"></span><span class="op"></span><span class="op"></span></span><span id="cb1-22"><span class="op"></span><span class="op"></span><span class="op"></span></span><span id="cb1-23"><span class="op"></span><span class="op"></span><span class="kw"></span></span><span id="cb1-24"></span><span id="cb1-25"><span class="co"></span></span><span id="cb1-26"><span class="op"></span><span class="op"></span><span class="op"></span></span><span id="cb1-27"><span class="kw"></span></span><span id="cb1-28"><span class="op"></span></span><span id="cb1-29"></span><span id="cb1-30"><span class="op"></span></span><span id="cb1-31"><span class="op"></span></span></code></pre></div>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external">
+<a href="./posts/2023-11-27-How_to_use_TextKit2.html" class="no-external-icon">
 <div class="listing-date">
 Nov 27, 2023
 </div>
@@ -348,27 +415,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1687219200000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="856">
-<div class="thumbnail"><a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1687219200000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="856">
+<div class="thumbnail"><a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2023/Long-Text-Pic-banner.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external">How to Release Your First iOS App</a>
+<a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external-icon">How to Release Your First iOS App</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvZ3JhbW1pbmc='); return false;">Programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external-icon">
 I just released my first iOS app, and man did I underestimate the App Submission process! I wish there was a handy compilation of resources and tips from someone that just…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external">
+<a href="./posts/2023-06-20-How_to_Release_Your_First_iOS_App.html" class="no-external-icon">
 <div class="listing-date">
 Jun 20, 2023
 </div>
@@ -378,27 +447,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="UGh5c2ljcw==" data-listing-date-sort="1671753600000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1022">
-<div class="thumbnail"><a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="UGh5c2ljcw==" data-listing-date-sort="1671753600000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1022">
+<div class="thumbnail"><a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2022/pandora_night.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external">Eclipse on Pandora and the Orbital Physics in Avatar</a>
+<a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external-icon">Eclipse on Pandora and the Orbital Physics in Avatar</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGh5c2ljcw=='); return false;">Physics</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external-icon">
 <p>A physics study of eclipse by a gas giant seen from its moon.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external">
+<a href="./posts/2022-12-23-Eclipse_on_pandora_and_orbital_physics.html" class="no-external-icon">
 <div class="listing-date">
 Dec 23, 2022
 </div>
@@ -408,27 +479,29 @@ ziyue li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="V2Vi" data-listing-date-sort="1669248000000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1328">
-<div class="thumbnail"><a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="V2Vi" data-listing-date-sort="1669248000000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1328">
+<div class="thumbnail"><a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2022/quarto-website.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external">Tips for Configuring a Quarto Website</a>
+<a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external-icon">Tips for Configuring a Quarto Website</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('V2Vi'); return false;">Web</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external-icon">
 Explore the GitHub Repo for this website to see how it’s set up: 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external">
+<a href="./posts/2022-11-24-tips_for_configuring_a_quarto_website.html" class="no-external-icon">
 <div class="listing-date">
 Nov 24, 2022
 </div>
@@ -438,27 +511,29 @@ ziyue li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="VHJhdmVs" data-listing-date-sort="1656720000000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="447">
-<div class="thumbnail"><a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="VHJhdmVs" data-listing-date-sort="1656720000000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="447">
+<div class="thumbnail"><a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2022/duck_lake-3.JPG" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external">Everything You Need to Know About Hiking the Duck Pass Trail</a>
+<a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external-icon">Everything You Need to Know About Hiking the Duck Pass Trail</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHJhdmVs'); return false;">Travel</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external-icon">
 <p>Hopefully everything you need for planning this beautiful hike.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external">
+<a href="./posts/2022-07-02-Duck_Pass_Trail.html" class="no-external-icon">
 <div class="listing-date">
 Jul 2, 2022
 </div>
@@ -468,27 +543,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="RGF0YSUyMFNjaWVuY2U=" data-listing-date-sort="1630177853000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1201">
-<div class="thumbnail"><a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="RGF0YSUyMFNjaWVuY2U=" data-listing-date-sort="1630177853000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1201">
+<div class="thumbnail"><a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2021/DataBlock_API_Workflow-Fastai.svg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external">Understanding Fastai’s DataBlock API</a>
+<a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external-icon">Understanding Fastai’s DataBlock API</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMFNjaWVuY2U='); return false;">Data Science</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external-icon">
 <p>A visualization and explanation of how the DataBlock API hooks into different steps of the data transformation process to make it customizable.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external">
+<a href="./posts/2021-08-19-data-block-api-in-fastai.html" class="no-external-icon">
 <div class="listing-date">
 Aug 28, 2021
 </div>
@@ -498,27 +575,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="UGh5c2ljcw==" data-listing-date-sort="1606405073000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2411">
-<div class="thumbnail"><a href="./posts/2020-11-26-what_is_temporature.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="UGh5c2ljcw==" data-listing-date-sort="1606405073000" data-listing-file-modified-sort="1797774822078" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2411">
+<div class="thumbnail"><a href="./posts/2020-11-26-what_is_temporature.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/2020/temperature.jpeg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2020-11-26-what_is_temporature.html" class="no-external">What is Temperature</a>
+<a href="./posts/2020-11-26-what_is_temporature.html" class="no-external-icon">What is Temperature</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGh5c2ljcw=='); return false;">Physics</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2020-11-26-what_is_temporature.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2020-11-26-what_is_temporature.html" class="no-external-icon">
 <p>The most general interpretation of temperature and how its definition and scale have evolved.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2020-11-26-what_is_temporature.html" class="no-external">
+<a href="./posts/2020-11-26-what_is_temporature.html" class="no-external-icon">
 <div class="listing-date">
 Nov 26, 2020
 </div>
@@ -528,27 +607,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="UGh5c2ljcw==" data-listing-date-sort="1590278400000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1120">
-<div class="thumbnail"><a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="UGh5c2ljcw==" data-listing-date-sort="1590278400000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1120">
+<div class="thumbnail"><a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external-icon">
 
 <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Wake.avon.gorge.2boats.arp.750pix.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external">Deriving the Kelvin Wake Pattern</a>
+<a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external-icon">Deriving the Kelvin Wake Pattern</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGh5c2ljcw=='); return false;">Physics</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external-icon">
 <p>When objects move at a constant speed through deep water, the intricate wave pattern can be derived by noticing that only waves stationary relative to the object persist.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external">
+<a href="./posts/2020-05-24-deriving_the_kelvin_wake_pattern.html" class="no-external-icon">
 <div class="listing-date">
 May 24, 2020
 </div>
@@ -558,27 +639,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1569110400000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="722">
-<div class="thumbnail"><a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1569110400000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="722">
+<div class="thumbnail"><a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external-icon">
 
-<img loading="lazy" src="./posts/images/setup_python.png" class="thumbnail-image">
+<img loading="lazy" data-src="./posts/images/setup_python.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external">How to Write the setup.py File for Python Packages</a>
+<a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external-icon">How to Write the setup.py File for Python Packages</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvZ3JhbW1pbmc='); return false;">Programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external-icon">
 <p>An example and explanation of some minimum things to configure in the setup.py</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external">
+<a href="./posts/2019-09-22-how-to-write-the-setup.py-file-for-python-packages.html" class="no-external-icon">
 <div class="listing-date">
 Sep 22, 2019
 </div>
@@ -588,27 +671,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="UGh5c2ljcw==" data-listing-date-sort="1566691200000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="17" data-listing-word-count-sort="3313">
-<div class="thumbnail"><a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="UGh5c2ljcw==" data-listing-date-sort="1566691200000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="17" data-listing-word-count-sort="3313">
+<div class="thumbnail"><a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external-icon">
 
-<img loading="lazy" src="./posts/images/Cosmo_Horizons.png" class="thumbnail-image">
+<img loading="lazy" data-src="./posts/images/Cosmo_Horizons.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external">Cosmological Perspective</a>
+<a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external-icon">Cosmological Perspective</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGh5c2ljcw=='); return false;">Physics</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external-icon">
 <p>Understanding some basic yet counter-intuitive concepts in an expanding universe.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external">
+<a href="./posts/2019-08-25-cosmological-perspective.html" class="no-external-icon">
 <div class="listing-date">
 Aug 25, 2019
 </div>
@@ -618,27 +703,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1560643200000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="278">
-<div class="thumbnail"><a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="UHJvZ3JhbW1pbmc=" data-listing-date-sort="1560643200000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="278">
+<div class="thumbnail"><a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./posts/images/css_grid.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external">Three Simple Steps to Start Using CSS Grid Template</a>
+<a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external-icon">Three Simple Steps to Start Using CSS Grid Template</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvZ3JhbW1pbmc='); return false;">Programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external-icon">
 <p>Start using this today, and skip all the headaches of webpage layout</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external">
+<a href="./posts/2019-06-16-three-simple-steps-to-start-using-css-grid-template.html" class="no-external-icon">
 <div class="listing-date">
 Jun 16, 2019
 </div>
@@ -648,27 +735,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="RGF0YSUyMFNjaWVuY2U=" data-listing-date-sort="1546819200000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="776">
-<div class="thumbnail"><a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="RGF0YSUyMFNjaWVuY2U=" data-listing-date-sort="1546819200000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="776">
+<div class="thumbnail"><a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./posts/images/Jupyter_Auto_Convert.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external">Export Jupyter Document With Optional Code Visibility</a>
+<a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external-icon">Export Jupyter Document With Optional Code Visibility</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMFNjaWVuY2U='); return false;">Data Science</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external-icon">
 <p>Generate an HTML file with a button to toggle code whenever the Jupyter notebook is saved</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external">
+<a href="./posts/2019-01-07-auto-generate-data-science-report-for-sharing.html" class="no-external-icon">
 <div class="listing-date">
 Jan 7, 2019
 </div>
@@ -678,27 +767,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="SW5mb3JtYXRpb24lMjBTY2llbmNl" data-listing-date-sort="1484870400000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2481">
-<div class="thumbnail"><a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="SW5mb3JtYXRpb24lMjBTY2llbmNl" data-listing-date-sort="1484870400000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2481">
+<div class="thumbnail"><a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./posts/images/3_Gods.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external">How I solved the world’s hardest logic puzzle</a>
+<a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external-icon">How I solved the world’s hardest logic puzzle</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('SW5mb3JtYXRpb24lMjBTY2llbmNl'); return false;">Information Science</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external-icon">
 <p>The logical paths I took to tackle the world’s hardest logic puzzle</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external">
+<a href="./posts/2017-01-20-how-i-solved-the-worlds-hardest-logic-puzzle.html" class="no-external-icon">
 <div class="listing-date">
 Jan 20, 2017
 </div>
@@ -708,27 +799,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="RGF0YSUyMFNjaWVuY2U=" data-listing-date-sort="1462147200000" data-listing-file-modified-sort="1792796024822" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="712">
-<div class="thumbnail"><a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external">
+<div class="quarto-post image-right" data-index="15" data-categories="RGF0YSUyMFNjaWVuY2U=" data-listing-date-sort="1462147200000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="712">
+<div class="thumbnail"><a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./posts/images/d3_part1.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external">Study Notes for D3.js - 7 Basic Concepts to Grasp</a>
+<a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external-icon">Study Notes for D3.js - 7 Basic Concepts to Grasp</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMFNjaWVuY2U='); return false;">Data Science</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external-icon">
 <p>I summarize 7 basic concepts that I find very important to understand when learning D3.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external">
+<a href="./posts/2016-05-02-notes-for-learning-d3-js.html" class="no-external-icon">
 <div class="listing-date">
 May 2, 2016
 </div>
@@ -738,27 +831,29 @@ Ziyue Li
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="UGh5c2ljcw==" data-listing-date-sort="1416614400000" data-listing-file-modified-sort="1792796024821" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1660">
-<div class="thumbnail"><a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external">
+<div class="quarto-post image-right" data-index="16" data-categories="UGh5c2ljcw==" data-listing-date-sort="1416614400000" data-listing-file-modified-sort="1797774822077" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1660">
+<div class="thumbnail"><a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./posts/images/Physics_In_Interstellar.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external">Black Hole Physics in Interstellar</a>
+<a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external-icon">Black Hole Physics in Interstellar</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGh5c2ljcw=='); return false;">Physics</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external-icon">
 <p>The Science of Interstellar</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external">
+<a href="./posts/2014-11-22-black-hole-physics-in-interstellar.html" class="no-external-icon">
 <div class="listing-date">
 Nov 22, 2014
 </div>
@@ -848,11 +943,30 @@ Ziyue Li
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/feynlee\.github\.io\/curiosity-notes");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -866,8 +980,70 @@ Ziyue Li
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -881,6 +1057,7 @@ Ziyue Li
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1043,44 +1220,54 @@ Ziyue Li
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1178,6 +1365,9 @@ Ziyue Li
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

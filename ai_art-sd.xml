@@ -9,7 +9,7 @@
 <link>https://feynlee.github.io/curiosity-notes/ai_art-sd.html</link>
 <atom:link href="https://feynlee.github.io/curiosity-notes/ai_art-sd.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Fri, 12 May 2023 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Cyberpunk Knight</title>
@@ -63,7 +63,7 @@
  ]]></description>
   <guid>https://feynlee.github.io/curiosity-notes/AI_art/stable_diffusion/Cyberpunk_Knight.html</guid>
   <pubDate>Fri, 12 May 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://feynlee.github.io/curiosity-notes/AI_art/stable_diffusion/Cyberpunk_Knight/cyberknight4.PNG" medium="image"/>
+  <media:content url="https://feynlee.github.io/curiosity-notes/AI_art/stable_diffusion/Cyberpunk_Knight/cyberknight4.PNG" medium="image" height="216" width="144"/>
 </item>
 <item>
   <title>Artwork Generation and Touchups Practice</title>
@@ -93,7 +93,7 @@
  ]]></description>
   <guid>https://feynlee.github.io/curiosity-notes/AI_art/stable_diffusion/Practice.html</guid>
   <pubDate>Sun, 12 Mar 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://feynlee.github.io/curiosity-notes/AI_art/stable_diffusion/Practice/knight.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://feynlee.github.io/curiosity-notes/AI_art/stable_diffusion/Practice/knight.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Year of the Rabbit</title>

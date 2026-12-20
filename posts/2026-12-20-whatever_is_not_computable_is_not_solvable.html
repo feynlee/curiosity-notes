@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ziyue Li">
+<meta name="dcterms.date" content="2026-12-20">
+<meta name="description" content="Why Penrose is wrong, why intuition is computation too, and what that says about the world.">
+
+<title>Whatever Is Not Computable Is Not Solvable – curiosity-notes</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-9c3a1e1c6575ec7941e65798f543bd82.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-75275a91616a9bd4c6fe6e1a04288a98.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-343667243"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-343667243', { 'anonymize_ip': true});
+</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script type="application/json" class="js-hypothesis-config">
+{
+  "theme": "clean"
+}
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    document.body.classList.add('hypothesis-enabled');
+  });
+</script>
+<script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=637e822e04255c001315118d&amp;product=inline-share-buttons&amp;source=platform" async="async"></script>
+<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="v97khzznr8B" data-description="Support me on Buy me a coffee!" data-message="" data-color="#5F7FFF" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
+
+
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Whatever Is Not Computable Is Not Solvable – curiosity-notes">
+<meta property="og:description" content="Why Penrose is wrong, why intuition is computation too, and what that says about the world.">
+<meta property="og:image" content="https://feynlee.github.io/curiosity-notes/posts/images/2026/computability-banner.jpg">
+<meta property="og:site_name" content="curiosity-notes">
+<meta property="og:image:height" content="887">
+<meta property="og:image:width" content="1774">
+<meta name="twitter:title" content="Whatever Is Not Computable Is Not Solvable – curiosity-notes">
+<meta name="twitter:description" content="Why Penrose is wrong, why intuition is computation too, and what that says about the world.">
+<meta name="twitter:image" content="https://feynlee.github.io/curiosity-notes/posts/images/2026/computability-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">curiosity-notes</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../TIL.html"> 
+<span class="menu-text">TIL</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../books/books.html"> 
+<span class="menu-text">Books</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-art" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI Art</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-art">    
+        <li>
+    <a class="dropdown-item" href="../ai_art-sd.html">
+ <span class="dropdown-text">Stable Diffusion</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ai_art-dd.html">
+ <span class="dropdown-text">Disco Diffusion</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-apps" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Apps</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-apps">    
+        <li>
+    <a class="dropdown-item" href="../Apps/Long-Text-Pic.html">
+ <span class="dropdown-text">Long Text Pic</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../Apps/BillSplit.html">
+ <span class="dropdown-text">BillSplit</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../Apps/PassPhoto.html">
+ <span class="dropdown-text">PassPhoto</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../Apps/Lexigen.html">
+ <span class="dropdown-text">Lexigen</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/feynlee"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://twitter.com/curiosity_notes"> <i class="bi bi-twitter" role="img" aria-label="Twitter">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-bi-rss" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+      <i class="bi bi-rss" role="img">
+</i> 
+ <span class="menu-text"></span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-bi-rss">    
+        <li>
+    <a class="dropdown-item" href="https://feynlee.github.io/curiosity-notes/index.xml"><i class="bi bi-rss" role="img" aria-label="Posts RSS">
+</i> 
+ <span class="dropdown-text">Subscribe to Posts</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://feynlee.github.io/curiosity-notes/TIL.xml"><i class="bi bi-rss" role="img" aria-label="TIL RSS">
+</i> 
+ <span class="dropdown-text">Subscribe to TIL</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://feynlee.github.io/curiosity-notes/projects.xml"><i class="bi bi-rss" role="img" aria-label="Projects RSS">
+</i> 
+ <span class="dropdown-text">Subscribe to Projects</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Whatever Is Not Computable Is Not Solvable</h1>
+                  <div>
+        <div class="description">
+          Why Penrose is wrong, why intuition is computation too, and what that says about the world.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">AI</div>
+                <div class="quarto-category">Math</div>
+                <div class="quarto-category">Philosophy</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Ziyue Li </p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 20, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#what-computable-and-solved-mean" id="toc-what-computable-and-solved-mean" class="nav-link active" data-scroll-target="#what-computable-and-solved-mean">What “computable” and “solved” mean</a></li>
+  <li><a href="#every-way-of-finding-an-answer-is-computation" id="toc-every-way-of-finding-an-answer-is-computation" class="nav-link" data-scroll-target="#every-way-of-finding-an-answer-is-computation">Every way of finding an answer is computation</a>
+  <ul>
+  <li><a href="#how-a-neural-network-works" id="toc-how-a-neural-network-works" class="nav-link" data-scroll-target="#how-a-neural-network-works">How a neural network works</a></li>
+  <li><a href="#how-human-intuition-works" id="toc-how-human-intuition-works" class="nav-link" data-scroll-target="#how-human-intuition-works">How human intuition works</a></li>
+  <li><a href="#generate-then-check" id="toc-generate-then-check" class="nav-link" data-scroll-target="#generate-then-check">Generate, then check</a></li>
+  <li><a href="#what-about-emotions" id="toc-what-about-emotions" class="nav-link" data-scroll-target="#what-about-emotions">What about emotions?</a></li>
+  </ul></li>
+  <li><a href="#penroses-argument" id="toc-penroses-argument" class="nav-link" data-scroll-target="#penroses-argument">Penrose’s argument</a></li>
+  <li><a href="#why-penrose-is-wrong" id="toc-why-penrose-is-wrong" class="nav-link" data-scroll-target="#why-penrose-is-wrong">Why Penrose is wrong</a></li>
+  <li><a href="#the-objections-that-remain" id="toc-the-objections-that-remain" class="nav-link" data-scroll-target="#the-objections-that-remain">The objections that remain</a></li>
+  <li><a href="#the-conclusion" id="toc-the-conclusion" class="nav-link" data-scroll-target="#the-conclusion">The conclusion</a></li>
+  <li><a href="#going-deeper-is-the-world-computable" id="toc-going-deeper-is-the-world-computable" class="nav-link" data-scroll-target="#going-deeper-is-the-world-computable">Going deeper: Is the world computable?</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+<p><em><a href="../posts/2026-12-20-whatever_is_not_computable_is_not_solvable-zh.html">中文版</a></em></p>
+<p><img src="images/2026/computability-banner.jpg" class="img-fluid"></p>
+<p>Said the other way around: <strong>whatever can be solved, can be computed.</strong></p>
+<p>I know the first reaction: push back. It sounds like I’m saying Einstein and Gauss were only following rules. But notice where that pushback comes from. It isn’t an argument. It’s a feeling that the mind, or consciousness, is somehow sacred, special, even a little magical. There must be <em>something</em> in there that no machine can have: intuition, insight, the flash of genius.</p>
+<p>Then AI happened. In a few years, machines went from struggling with simple logic puzzles to cracking top-level math problems.</p>
+<p>As far as I can see, there is only one serious argument against the claim: Roger Penrose’s. As AI keeps advancing, I think more and more people will come to see that he is wrong. But a feeling isn’t enough. So in this post I want to take his logic apart, step by step, and push the reasoning to the end. Pushed to the end, the conclusion is close to obvious. You could even call it a truism.</p>
+<p>And at the end, I’ll take the same claim out into the real world, where it leads to a deeper question: <strong>how does the world itself run?</strong></p>
+<section id="what-computable-and-solved-mean" class="level2">
+<h2 class="anchored" data-anchor-id="what-computable-and-solved-mean">What “computable” and “solved” mean</h2>
+<p>Let me first pin down two words.</p>
+<p>“Computable” has nothing to do with computers. In 1936, Alan Turing pinned down what a “mechanical method” is by imagining a person with pencil and paper. (Back then, “computer” was a job title.) A method is computable if:</p>
+<ol type="1">
+<li>It is a finite list of exact rules.</li>
+<li>You follow the rules one step at a time.</li>
+<li>Each step is so simple that a careful clerk with no special talent could do it, and anyone could check it.</li>
+<li>If you follow it correctly, you get an answer after a finite number of steps.</li>
+</ol>
+<p>By “solved” I mean: you have an answer, <em>and</em> a way to show it’s right that someone else can check. Not a hunch. Not “trust me.”</p>
+<p>One distinction matters a lot here. The world “answers” things all the time just by happening. The weather doesn’t calculate anything. It just happens. That’s not what I mean by solving. A solution is something <em>we</em> come up with: a model, an equation, a proof, or a prediction good to some accuracy, written in the language of math and logic so that someone else can follow it and check it. The forecast is a solution. The storm is not.</p>
+<p>What about analog computers? Just build a physical system that behaves like your problem, and watch what it does. A classic example: dip a wire frame in soapy water, and the film settles into the smallest possible surface for that frame. That’s a clever experiment and a great source of hints. But by itself it’s a measurement, not a solution. To turn it into one, you need a reason to trust that the system really matches your problem, and you can only read the result to a finite number of digits. That reasoning and that reading are, again, steps someone can check. So any solution we can come up with, or more precisely, any method that takes us from a question to an answer we can explain, is computable by definition. How the world itself runs is a different question. I’ll come back to it at the end.</p>
+<p>Checking is clearly computation. Mathematicians now do it literally: in 2022, a program called Lean checked, step by step, a hard new theorem by Peter Scholze and Dustin Clausen, with no “understanding” at all. And this works for mathematics as a whole. Math is the study of every kind of logic we can think of, and any proof in it can, in principle, be written in Lean as a chain of steps a computer can check. So mathematics itself, as far as we can do it, is computable. (Gödel’s limits, which come later, still apply, but they apply to everyone.)</p>
+<p>Is this the right definition? In the 1930s, Turing, Alonzo Church and Kurt Gödel defined “mechanical method” in completely different ways, and all three turned out to be equivalent. This is the <strong>Church-Turing thesis</strong>: anything a mechanical method can do, a Turing machine (an idealized computer) can do. In 90 years, nobody has found a counterexample.</p>
+<p>One common confusion: Turing also showed that no single program can tell, for <em>every</em> program, whether it will stop or run forever. That doesn’t mean “machines can’t, but humans can.” It means <em>nobody</em> has one method that works for every case.</p>
+</section>
+<section id="every-way-of-finding-an-answer-is-computation" class="level2">
+<h2 class="anchored" data-anchor-id="every-way-of-finding-an-answer-is-computation">Every way of finding an answer is computation</h2>
+<p>Checking is computation. Almost nobody disputes that. The real objection is about <em>finding</em>: “Fine, checking is mechanical. But coming up with the idea? That’s intuition. A sudden flash. It comes from somewhere outside logic, outside the system.”</p>
+<p>This is the misconception I most want to clear up, because the whole debate rests on it.</p>
+<p>People picture computation as slow, explicit steps, and intuition as the opposite: fast, wordless, mysterious. But today we have a ready-made example. Modern AI runs on “intuition.” We don’t fully understand how it gives rise to intelligence, but we know exactly how it works mechanically: every step it takes is a simple calculation.</p>
+<section id="how-a-neural-network-works" class="level3">
+<h3 class="anchored" data-anchor-id="how-a-neural-network-works">How a neural network works</h3>
+<p>A neural network is a web of many simple units. Each connection between two units has a number, called a <em>weight</em>, that says how strongly one unit affects the next. A large model has billions of weights. Input ➡️ output, and in between:</p>
+<ul>
+<li>The input (some text, or a Go board) is turned into numbers.</li>
+<li>Each unit multiplies each incoming number by its weight, adds them up, and applies a simple rule (for example, “if the total is negative, output zero”).</li>
+<li>The result passes to the next layer. After many layers, an answer comes out, such as how likely each possible next word is.</li>
+</ul>
+<p>To <em>learn</em>, it starts with random weights. You show it an example, compare its output with the right answer, and nudge every weight a tiny bit in the direction that shrinks the error. Repeat billions of times.</p>
+<p>Nobody writes rules about grammar, physics or logic into it. But to predict well across trillions of words, it can’t just memorize. There’s far too much. It is forced to <em>compress</em>: to find the patterns underneath, like how facts connect and how an argument goes from one step to the next. That knowledge ends up condensed in the weights.</p>
+<p>So a new problem goes in, and an answer comes out, with no visible reasoning steps. From the outside, that is no different from intuition.</p>
+<p>The most famous example: in 2016, against Lee Sedol, AlphaGo played its “move 37.” By AlphaGo’s own estimate, a human would play it about 1 time in 10,000. Commentators called it unprecedented, creative, even beautiful. If that isn’t intuition, I can’t think what is.</p>
+<p>Now check it against the four conditions. Everything the network does is a multiplication, an addition, or a rule like “negative becomes zero.” Finite exact rules, one step at a time, each easy to check, done in finite time. A clerk with a pencil could, in principle, carry out every step of move 37. It might take thousands of years, but no step would need “insight.”</p>
+<p>So AI intuition is 100% computation. It just doesn’t <em>look</em> like rule-following, because the rules live at a level you can’t see: they’re about numbers, not about Go.</p>
+</section>
+<section id="how-human-intuition-works" class="level3">
+<h3 class="anchored" data-anchor-id="how-human-intuition-works">How human intuition works</h3>
+<p>Your brain is also a network: about 86 billion neurons, joined by synapses. Each neuron gathers signals from others and “fires” when they’re strong enough. Learning works largely by changing the strength of these connections. Real neurons are far messier than artificial ones, but the principle is the same: experience is stored in connection strengths, and answers come from signals flowing through them.</p>
+<p>Psychology tells the same story. Chess masters who glance at a real game position for about five seconds can rebuild it very accurately. But in a famous 1973 study, William Chase and Herbert Simon showed that with pieces placed <em>randomly</em>, masters do no better than ordinary players. They don’t have better memories. They have a huge store of learned patterns. Simon’s summary, which Daniel Kahneman also quotes in <em>Thinking, Fast and Slow</em>: “Intuition is nothing more and nothing less than recognition.”</p>
+<p>That’s all intuition is: experience condensed into connections, fast pattern matching, an answer with no visible steps. It’s the same structure as the network. It feels mysterious only because we can’t watch our own neurons work. Our awareness gets the result, not the process.</p>
+</section>
+<section id="generate-then-check" class="level3">
+<h3 class="anchored" data-anchor-id="generate-then-check">Generate, then check</h3>
+<p>The mathematician Henri Poincaré tells a famous story. After weeks of hard work on a problem, he was getting on a bus: “At the moment when I put my foot on the step, the idea came to me.” Then: “On my return to Caen, for conscience’ sake, I verified the result at my leisure.”</p>
+<p>That’s the whole process. Intuition proposes, and careful logic checks. AI now works the same way. In 2024, Google DeepMind’s AlphaProof reached silver-medal level at the International Mathematical Olympiad: a neural network proposed proof steps, and Lean checked them.</p>
+<p>Both halves are computation. So the whole act of solving, finding plus checking, is computation.</p>
+<p>And if someone still insists human intuition is different, there’s a backstop. If a checkable solution exists, a completely dumb machine can find it too: list every possible text in order (length 1, then length 2, and so on) and check each one. It might take longer than the age of the universe, but that’s a question of cost, not of possibility.</p>
+<p>So whatever intuition is, it can’t solve anything computation can’t. At most, it’s faster.</p>
+<p>We don’t yet know every detail of how the brain produces intuition, but we don’t need to. We now have machines with intuition, and we know exactly what they’re made of: computation. In short, all intuition, human or machine, is computation, and what computation can’t solve, intuition can’t either.</p>
+</section>
+<section id="what-about-emotions" class="level3">
+<h3 class="anchored" data-anchor-id="what-about-emotions">What about emotions?</h3>
+<p>Some will say: fine, intuition is pattern matching. But emotions? Love, fear, a sudden “irrational” outburst? Surely those are beyond computation.</p>
+<p>I don’t think so.</p>
+<p>Emotions don’t come from nowhere. Anger, fear, love and jealousy have causes, triggers and regularities. That’s why a good friend, a novelist or a language model can often predict how someone will feel. Even our “illogical” behavior isn’t lawless. Psychologists have mapped our biases in great detail (Kahneman’s book is full of them), and they are <em>systematic</em>: people get things wrong in the same ways, again and again. That is exactly what makes them predictable. The patterns behind emotions are more tangled than the rules of logic, too tangled to write down by hand, but not beyond learning. And whatever can be learned can be computed.</p>
+<p>As AI gets bodies, faces and voices, I expect humanoid robots to learn these patterns too, and to show something that works like fear, joy or attachment. Whether it “feels” the way we do is another question. But it may well show us that emotions aren’t exclusive to humans or animals.</p>
+<p>To me, this points to something deeper. A thought, a hunch, a feeling: none of them depends on the stuff it runs on. The same pattern can live in neurons or in silicon. In the end, everything is information. Information is more fundamental than the material.</p>
+</section>
+</section>
+<section id="penroses-argument" class="level2">
+<h2 class="anchored" data-anchor-id="penroses-argument">Penrose’s argument</h2>
+<p>Apart from the feeling that the mind is magic, there is really only one serious argument against all this. It comes from Roger Penrose, who won the 2020 Nobel Prize in Physics for his work on black holes.</p>
+<p>His view is that what the human mind does, a computer can’t do, even in principle. He doesn’t just say the mind is special. He gives a logical argument, across several books, such as <em>The Emperor’s New Mind</em> (1989) and <em>Shadows of the Mind</em> (1994), built on <strong>Gödel’s incompleteness theorem</strong> (1931). So first, Gödel’s idea in four steps:</p>
+<ol type="1">
+<li>Take any <strong>formal system</strong> F: a fixed set of starting assumptions (<em>axioms</em>) plus fixed rules for deriving new statements, where F can do basic arithmetic.</li>
+<li>Gödel showed how to build, inside F, a sentence G that in effect says: <strong>“This sentence cannot be proved in F.”</strong></li>
+<li>If F could prove G, F would contradict itself: G says “I can’t be proved,” yet here is a proof. So, <strong>as long as F never contradicts itself</strong> (we call that <em>consistent</em>), F cannot prove G.</li>
+<li>But “F cannot prove G” is exactly what G says. So G is true, and F can’t prove it.</li>
+</ol>
+<p>Penrose’s reasoning: suppose my mind is some formal system F. I can follow these steps and <em>see</em> that G is true, but F can’t prove G. So my mind isn’t F. Since F could be any system, my mind isn’t any system. In 1994 he summed it up: “Mathematicians are not using a knowably sound calculation procedure in order to ascertain mathematical truth.” (“Sound” means it never leads to a false conclusion.)</p>
+<p>Notice what this “seeing” is: mathematical intuition, the very thing the last section was about. He goes on to claim it comes from new, non-computable physics: a gravity-driven quantum “collapse” that, with the anesthesiologist Stuart Hameroff, he places in tiny structures inside brain cells called microtubules (the “Orch OR” theory).</p>
+<p>It’s a clever argument. But in my view, its logic has a hole.</p>
+</section>
+<section id="why-penrose-is-wrong" class="level2">
+<h2 class="anchored" data-anchor-id="why-penrose-is-wrong">Why Penrose is wrong</h2>
+<p>The shape of his argument is:</p>
+<ul>
+<li>A system can’t see past itself.</li>
+<li>The human mind can see past <em>every</em> system.</li>
+<li>So the mind isn’t a system.</li>
+</ul>
+<p>The problem is the second line. Nobody has ever shown that the mind can see past <em>its own</em> system. What can be shown is only that it sees past <em>other</em>, smaller systems, and machines can do that too. Take the whole of logic and mathematics that we have learned (mathematicians usually write it down as set theory, ZFC). We can’t step outside it to prove it’s consistent. We just trust it.</p>
+<p>⭐ 1. <strong>The hidden assumption.</strong></p>
+<p>Go back to step 3. G is true only <em>if F is consistent</em>. So what Penrose really sees is only: “if F is consistent, then G is true.” To use this on himself, he’d have to be 100% sure that his own reasoning never contradicts itself, and he’d have to write down exactly which system his brain <em>is</em>. Nobody can do either.</p>
+<p>Gödel’s <em>second</em> theorem says a consistent system can’t prove its own consistency, and that holds for people too. The logician Gottlob Frege spent years building a foundation for all of mathematics, and in 1902 a letter from Bertrand Russell showed that the whole system contradicted itself. As the philosopher David Chalmers put it: “Perhaps we are sound, but we cannot know unassailably that we are sound.”</p>
+<p>⭐ 2. <strong>“Stepping outside” is just adding a rule.</strong></p>
+<p>“Stepping outside” F really means adding one more assumption: “F is consistent.” In that bigger system, call it F+, the proof that G is true is completely mechanical, and a computer can check it. And F+ has its own Gödel sentence, and so on. It’s a ladder, and each rung is a bigger rulebook. When Gerhard Gentzen proved the consistency of arithmetic in 1936, he used a stronger principle: he climbed one rung, with an ordinary, checkable proof.</p>
+<p>So what is at the top of the ladder? Logic and mathematics itself: everything we have learned about how to reason (mathematicians usually write it as set theory, ZFC). That is the rulebook Penrose uses when he “sees” that a Gödel sentence is true, and it can’t prove its own consistency either. We trust it because it has always worked, not because we stepped outside it.</p>
+<p>So the picture isn’t “humans outside, machines stuck inside.” Everyone stands on some rung, sees clearly what’s below, and can’t prove the rung under their own feet. For humans, the top rung is our own logic, and we can’t step outside it any more than a machine can step outside its rules.</p>
+<p>⭐ 3. <strong>Humans and AI are on the same level.</strong></p>
+<p>That leaves one question: whose rulebook is bigger? Penrose compares a person who knows a lot of logic with a machine that reasons inside one narrow set of axioms. That isn’t a fair fight. And he misses one thing: the human rulebook is learned.</p>
+<p>When you understood the Gödel sentence a few minutes ago, you used logic you learned from teachers and books, condensed in your neurons. The “seeing” is just recognition built on that. The brain, like AI, is at heart a condensation of what it has learned about the world. So the mind as a “system” isn’t a set of hard-coded axioms. It is the “rules of the world” it has learned.</p>
+<p>And learning itself is a climb. Penrose’s step, accepting “the old system is consistent” and moving up a rung, is exactly what learning does. Keep learning, and whether you’re a person or a neural network, you end up on the biggest rung there is: the world itself. The most you can learn is everything logic allows. Nothing prevents that. Of course, learning is still computation, so Gödel’s limits apply to it. But they apply to us in exactly the same way.</p>
+<p>In fact, it’s already happening. You can ask an AI about Gödel’s theorem today, and it can reason through the whole argument and apply it to new problems. That itself is strong evidence that its “understanding” is on the same level as ours. Its biggest rulebook, like ours, is logic and mathematics (ZFC, say), and that rulebook can’t prove its own consistency or soundness either. If the world has truths no rulebook can reach, they are out of reach for both of us. I can’t think of any “non-algorithmic truth” that only humans could grasp and AI couldn’t.</p>
+<p>⭐ 4. <strong>Quantum mechanics changes the cost, not whether there’s a solution.</strong></p>
+<p>To be clear, this point isn’t a rebuttal of Penrose. He doesn’t use quantum mechanics as we know it as his argument. What he needs is <em>new</em> physics that nobody has confirmed: “maybe some undiscovered physics isn’t computable, and maybe the brain happens to use it” (more on that in the next section). But many people hear “quantum” and assume it means mysterious and non-computable. So this is just an explanation for the reader, and one I think Penrose himself would agree with.</p>
+<p>Quantum mechanics brings in randomness, but the probabilities still follow a precise equation (Schrödinger’s equation), and an ordinary computer can follow it. In 1985 David Deutsch showed that a quantum computer can’t compute anything an ordinary computer can’t. It is only faster at some things, sometimes much faster, but that’s a question of cost, not of possibility. (The technical name is “BQP is contained in PSPACE.”) As for “true randomness,” I can’t see how it makes any real difference. A lucky guess still has to be checked, and checking is computation.</p>
+</section>
+<section id="the-objections-that-remain" class="level2">
+<h2 class="anchored" data-anchor-id="the-objections-that-remain">The objections that remain</h2>
+<p>A few objections are left, but none of them shakes the claim.</p>
+<p>⭐ 1. <strong>Unknown physics.</strong> Maybe some laws of nature aren’t computable, and the brain happens to use them. That’s Penrose’s bet. It is a possibility. I think it’s very, very unlikely: in 2000, the physicist Max Tegmark calculated that quantum states in the warm, wet brain fall apart far too fast to affect thinking (Hameroff’s team disputes this). But even granting it, the claim stands. If the brain can use such physics, in principle so can machines. And any answer it gives is either checkable, so the dumb list-and-check machine could have found it too, or not checkable, so nothing has been solved.</p>
+<p>⭐ 2. <strong>“The Church-Turing thesis isn’t a theorem.”</strong> True, and it can’t be one, because “a step anyone can follow and check” isn’t a mathematical object. But in 90 years, every model of computation anyone has proposed, from Church’s to quantum computers, has turned out to compute exactly the same things. Any method that can be written down and checked is a computation.</p>
+<p>⭐ 3. <strong>“Isn’t this winning by definition?”</strong> I defined “solved” as “checkable.” That’s not a trick. It’s the standard math and science already use: a result counts only when other people can check it. Anything less is a hunch.</p>
+<p>⭐ 4. <strong>“Today’s AI can’t do everything we can.”</strong> Agreed, not yet. Getting AI to learn everything we know may still take more data and better training methods, and that may be a hard engineering problem. But it’s only a matter of time, not something impossible in principle. In principle, it can learn everything we can learn.</p>
+</section>
+<section id="the-conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="the-conclusion">The conclusion</h2>
+<p>So let me say it plainly.</p>
+<p>Every way of solving a problem, coming up with the idea or checking it, is computation. Intuition is computation: knowledge condensed in a network, whether the network is made of neurons or of numbers. Emotions are learnable patterns. Penrose’s “seeing” is a climb up a ladder of rulebooks, a ladder machines can climb too, and nobody, human or machine, can step off the top rung. Quantum mechanics changes the speed, not whether there’s a solution. And any solution that can be checked, a machine can find.</p>
+<p>There is no back door. There is no magic in the mind that escapes the rules.</p>
+<p><strong>Whatever is not computable is not solvable.</strong></p>
+<p>Not for machines, not for us, not for anyone.</p>
+<p>This doesn’t make the mind smaller. Quite the opposite: it means what we do can be understood, rebuilt and extended, and AI is only starting to show us that. Those who still say AI only learns existing knowledge and can never truly understand or create are already being proven wrong.</p>
+</section>
+<section id="going-deeper-is-the-world-computable" class="level2">
+<h2 class="anchored" data-anchor-id="going-deeper-is-the-world-computable">Going deeper: Is the world computable?</h2>
+<p>So far I’ve applied the claim to us: to every solution we can come up with. Everything we perceive follows rules: the planets, a proof, a chess master’s hunch, even our emotions. And whatever follows rules can, in principle, be learned and recreated by computation. To me, that’s the most amazing fact about the world: it is logical. As Einstein put it in 1936: “One may say ‘the eternal mystery of the world is its comprehensibility.’”</p>
+<p>So only one question is left: how does the world itself <em>carry out</em> these rules? Remember the distinction from the start: the forecast is a solution, the storm is not. The storm just happens. But how does it “happen”? What carries out the rules?</p>
+<p>⭐ 1. <strong>Computation is bigger than our computers.</strong></p>
+<p>When we hear “computation,” we usually picture the machine in your laptop. It’s built on a design by John von Neumann from the 1940s, with a central clock: with every tick, the whole machine moves one locked step forward. But that’s only one way to compute. A quantum computer works differently. Its bits are linked into one quantum state that evolves as a whole. In 1982 Richard Feynman put it bluntly: “Nature isn’t classical, dammit, and if you want to make a simulation of nature, you’d better make it quantum mechanical.” And there may well be ways to compute that nobody has imagined yet. Turing’s clerk with pencil and paper is the right model for <em>our</em> solutions. It doesn’t have to be the model for how nature runs.</p>
+<p>⭐ 2. <strong>Nature isn’t bound by a clock.</strong></p>
+<p>Take the weather. It is chaotic: a tiny change at the start keeps growing until it changes everything. This is the meteorologist Edward Lorenz’s “butterfly effect.” A clocked simulation can’t make its time steps infinitely small, and its numbers can’t have infinitely many digits, and each tiny rounding error is a butterfly. So no computer can follow the real weather exactly for long. (A forecast to some accuracy is still a real solution.) But the atmosphere itself has no such trouble. It runs every moment at full detail, with no rounding and no lag.</p>
+<p>Stephen Wolfram calls this kind of thing <strong>computational irreducibility</strong>: for many systems there is no shortcut, and the only way to know exactly what happens is to go through every step. For the weather at full detail, that means the only way to know it exactly is to let it happen.</p>
+<p>⭐ 3. <strong>Nature isn’t exact either, but space-time is not a grid.</strong></p>
+<p>You might say nature itself isn’t infinitely precise. That’s true. Heisenberg’s uncertainty principle says a particle’s position and momentum can never both be sharp. And at the Planck length, about 1.6 × 10^-35 meters, our theories stop working, because to probe a smaller distance you’d have to pack so much energy into so small a place that you’d make a black hole.</p>
+<p>So is the universe a grid, with the Planck length as its pixel? No.&nbsp;A grid has special directions and a special frame of reference. Relativity says there are neither, and experiments agree with astonishing precision: in 2009, NASA’s Fermi telescope caught a burst of gamma rays whose light had traveled for billions of years, and high-energy and low-energy photons arrived within about a second of each other. That ruled out the simplest grid-like models of space. Nature is fuzzy at the bottom, not pixelated.</p>
+<p>⭐ 4. <strong>The universe has no single clock.</strong></p>
+<p>A computer needs a clock. The universe doesn’t seem to have one. In relativity there is no universal “now”: observers moving differently disagree about which distant events happen at the same time. Only the order of cause and effect is agreed on. Each thing runs in its own time, following the same laws.</p>
+<p>The physicist John Wheeler had a bold guess in 1989, called <strong>“it from bit”</strong>: every particle, every field, even space-time itself, at bottom comes from information. That fits what we saw with emotions: information first, material second. But it only makes the question sharper. If the universe processes information, what is it running on? And how does it “tick”?</p>
+<p>The universe doesn’t run like any computer we know. It has no global clock, no grid, no rounding errors. It just follows its laws, everywhere, at once. What is running it all? I don’t know. Nobody does.</p>
+<p>But we do know one thing. As long as the universe follows its laws, it must be carrying out <em>some</em> kind of computation, in some fashion. So the real question isn’t whether the universe computes. It’s whether <em>we</em> can reproduce that computation, to any accuracy we like. That’s what being solvable means.</p>
+<p>The chaotic system is the sharpest test. Maybe to reproduce everything about the weather, we’d have to go all the way down to the level of reality itself and compute there. If we can, we’ll do it. If we can’t, there’s a computational wall. But even then, nothing could do better. Our brains, our math, our machines, our experiments: all of them are inside this universe, inside its laws. If we can’t compute it with everything we have, nothing can solve it for us. We can only wait for it to happen.</p>
+<p>So even at the edge of physics, the conclusion holds. Nature runs it every second, but as long as we can’t compute it, it has no solution for us. Because everything we do is computation.</p>
+<p><strong>Whatever is not computable is not solvable.</strong></p>
+
+
+<div class="sharethis-inline-share-buttons pt-5">
+
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/feynlee\.github\.io\/curiosity-notes");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<input type="hidden" id="giscus-base-theme" value="preferred_color_scheme">
+<input type="hidden" id="giscus-alt-theme" value="preferred_color_scheme">
+<script>
+  function loadGiscus() {
+    // Function to get the theme based on body class
+    const getTheme = () => {
+      let baseTheme = document.getElementById('giscus-base-theme').value;
+      let altTheme = document.getElementById('giscus-alt-theme').value;
+      return document.body.classList.contains('quarto-dark') ? altTheme : baseTheme;
+    };
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.dataset.repo = "feynlee/curiosity-notes";
+    script.dataset.repoId = "MDEwOlJlcG9zaXRvcnkyNDgwOTkxNzg=";
+    script.dataset.category = "Announcements";
+    script.dataset.categoryId = "DIC_kwDODsmxas4CR7S3";
+    script.dataset.mapping = "title";
+    script.dataset.reactionsEnabled = "1";
+    script.dataset.emitMetadata = "0";
+    script.dataset.inputPosition = "top";
+    script.dataset.theme = getTheme();
+    script.dataset.lang = "en";
+    script.crossOrigin = "anonymous";
+    // Append the script to the desired div instead of at the end of the body
+    document.getElementById("quarto-content").appendChild(script);
+  }
+  loadGiscus();
+</script>
+</div> <!-- /content -->
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
