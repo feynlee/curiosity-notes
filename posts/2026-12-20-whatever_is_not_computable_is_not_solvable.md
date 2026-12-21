@@ -19,7 +19,7 @@ I know the first reaction: push back. It sounds like I'm saying Einstein and Gau
 
 Then AI happened. In a few years, machines went from struggling with simple logic puzzles to cracking top-level math problems.
 
-As far as I can see, there is only one serious argument against the claim: Roger Penrose's. As AI keeps advancing, I think more and more people will come to see that he is wrong. But a feeling isn't enough. So in this post I want to take his logic apart, step by step, and push the reasoning to the end. Pushed to the end, the conclusion is close to obvious. You could even call it a truism.
+As far as I can see, there is only one serious argument against the claim: Roger Penrose's. As AI keeps advancing, I think more and more people will come to see that he is wrong. But a feeling isn't enough. So in this post I want to take his logic apart, step by step, and push the reasoning to the end. Pushed to the end, the conclusion is close to obvious. You could even call it trivial.
 
 And at the end, I'll take the same claim out into the real world, where it leads to a deeper question: **how does the world itself run?**
 
